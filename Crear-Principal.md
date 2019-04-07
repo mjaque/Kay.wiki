@@ -8,7 +8,8 @@ La clase Principal debe:
 
 Por ejemplo:
 
-`public class Principal extends Application`{
+```java
+public class Principal extends Application`{
 
 	// Datos del Programa y Tamaño de Pantalla como constantes
 	static final double VERSION = 0.1;
@@ -30,4 +31,5 @@ Por ejemplo:
 		ventana.setScene(new Escena());  // Asociamos la escena
 		ventana.show();  // Hacemos visible la ventana principal
 	}
-}`
+}
+```
