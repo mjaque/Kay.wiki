@@ -3,7 +3,8 @@ Cada Escena necesita un elemento raíz, puede ser una imagen, un texto, una figu
 
 Lo que haremos será crear un Grupo como constante estática y utilizarla al crear la clase. Después, en el constructor de la Escena, añadiremos el resto de elementos al grupo RAIZ:
 
-`public class Escena extends Scene {
+```java
+public class Escena extends Scene {
 
 	static final Group RAIZ = new Group(); // Grupo raíz de la Escena
 
@@ -13,4 +14,5 @@ Lo que haremos será crear un Grupo como constante estática y utilizarla al cre
 		// Añadimos el resto de elementos con el método add
 		RAIZ.getChildren().add(... otro elemento ...);
 	}
-}`
+}
+```
