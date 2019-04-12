@@ -10,6 +10,12 @@ Un ImageView nos permite mostrar una imagen en la Escena.
 	ImageView iv = new ImageView(IMAGEN);
 	RAIZ.getChildren().add(iv);
 ```
+* También es posible crear el ImageView y luego asignarle o cambiarle la imagen:
+```java
+	ImageView iv = new ImageView();
+	iv.setImage(IMAGEN);
+```
+
 * Podemos definir la posición en la que se mostrará el ImageView en la Escena con sus métodos setX() y setY().
 * Es recomendable aplicar al ImageView otros métodos:
 ```java
