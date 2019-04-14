@@ -6,3 +6,4 @@ Ayudas para programar:
 * [[Cómo crear una Escena.|Crear Escena]]
 * [[Cómo crear un ImageView y añadirlo a la Escena.|Crear ImageView]]
 * [[Cómo animar una Escena.|Animador]]
+* [[Efectos de Sonido.|Efectos de Sonido]]
